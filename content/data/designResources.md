@@ -10,38 +10,27 @@ aliases:
   - data/unsplash
 ---
 
-A reference desk for palettes, typography, icons, illustrations, and photographs.
+A reference desk for palettes, typography, icons, illustrations, and photographs
 
 ## Color palettes
-
-**Adobe Color** — an interactive colour wheel for building web palettes.
-
+**Adobe Color** — an interactive colour wheel for building web palettes
 - https://color.adobe.com/it/create/color-wheel
 
 ## Fonts
-
-**Google Fonts** — a free web font library with direct embedding.
-
+**Google Fonts** — a free web font library with direct embedding
 - https://fonts.google.com
 
 ## Icons
-
-**Bootstrap Icons** — a free SVG icon set designed for Bootstrap.
-
+**Bootstrap Icons** — a free SVG icon set designed for Bootstrap
 - https://icons.getbootstrap.com
 
 ## Illustrations
-
-**unDraw** — free customisable vector illustrations.
-
+**unDraw** — free customisable vector illustrations
 - https://undraw.co/illustrations
 
 ## Photographs
-
-**Unsplash** — a photo library for sample images.
-
+**Unsplash** — a photo library for sample images
 - https://unsplash.com/it
 
 ## Connections
-
-- [[bootstrap|Bootstrap]] — The icon collection above belongs to the Bootstrap ecosystem.
+- [[bootstrap|Bootstrap]] — The icon collection above belongs to the Bootstrap ecosystem

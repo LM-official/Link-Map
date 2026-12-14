@@ -5,5 +5,4 @@ tags:
 ---
 
 A beginner method to solve the cube layer by layer
-
 - https://www.youtube.com/watch?v=ldrcaBgC-UA

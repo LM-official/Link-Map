@@ -5,5 +5,4 @@ tags:
 ---
 
 Why pseudo-random generators are predictable, and how they get broken
-
 - https://www.youtube.com/watch?v=XDsYPXRCXAs

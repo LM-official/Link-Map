@@ -5,5 +5,4 @@ tags:
 ---
 
 Measures page load performance and suggests fixes
-
 - https://pagespeed.web.dev

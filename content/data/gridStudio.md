@@ -6,5 +6,4 @@ tags:
 ---
 
 Old electronic component reassembled in a designer frame
-
 - https://gridstudio.cc

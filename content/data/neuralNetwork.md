@@ -6,10 +6,8 @@ tags:
 ---
 
 Visual introduction to how neural networks learn
-
 - https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
 
 ## Connections
-
-- [[aiTax|How AI is making everything more expensive]] — Connects the technology to the economic costs of deploying AI.
-- [[machineVsUs|Why no machine can truly replicate us]] — Connects a technical learning model to broader questions about human cognition.
+- [[aiTax|How AI is making everything more expensive]] — Connects the technology to the economic costs of deploying AI
+- [[machineVsUs|Why no machine can truly replicate us]] — Connects a technical learning model to broader questions about human cognition

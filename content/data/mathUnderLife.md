@@ -4,6 +4,5 @@ tags:
   - documentary
 ---
 
-The hidden math that governs life.
-
+The hidden math that governs life
 - https://www.youtube.com/watch?v=tL9Lw250spc
