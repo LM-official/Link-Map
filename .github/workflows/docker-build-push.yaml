@@ -8,7 +8,7 @@ on:
     branches: [v4]
     paths:
       - .github/workflows/docker-build-push.yaml
-      - quartz/**
+      - quartzV4/**
   workflow_dispatch:
 
 jobs:
@@ -78,6 +78,8 @@ jobs:
         id: build-and-push
         uses: docker/build-push-action@v6
         with:
+          context: .
+          file: quartzV4/Dockerfile
           push: ${{ github.event_name != 'pull_request' }}
           build-args: |
             GIT_SHA=${{ env.GITHUB_SHA }}

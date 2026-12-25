@@ -10,6 +10,9 @@ jobs:
     if: ${{ github.repository == 'jackyzha0/quartz' }}
     runs-on: ubuntu-latest
     name: Build Preview
+    defaults:
+      run:
+        working-directory: quartzV4
     steps:
       - uses: actions/checkout@v6
         with:
@@ -34,10 +37,10 @@ jobs:
         run: npm run check
 
       - name: Build Quartz
-        run: npx quartz build -d docs -v
+        run: npm run quartz -- build -d docs -v
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v5
         with:
           name: preview-build
-          path: public
+          path: quartzV4/public

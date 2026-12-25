@@ -80,12 +80,19 @@ Choose a primary home by where you would expect to find the entry again. Keep a 
 ---
 
 ## 🛠️ Build locally
-Use Node.js 22 or newer and npm 10.9.2 or newer:
+Quartz v4 and its configuration, dependencies, and generated website live in [`quartzV4/`](quartzV4/). It reads the notes directly from the repository's `content/` folder.
+
+Use Node.js 22 or newer and npm 10.9.2 or newer. From the repository root, run:
 
 ```sh
+cd quartzV4
 npm ci
-npx quartz build --serve
+npm run quartz -- build --serve
 ```
+
+Run `npm run quartz -- build` from `quartzV4/` to generate the site in `quartzV4/public/`. GitHub Actions automatically builds and deploys that directory to GitHub Pages when changes are pushed to the `v4` branch.
+
+Quartz upgrades require merging upstream source changes into `quartzV4/`, since the upstream project uses a root-level layout.
 
 Before publishing, build Quartz and check that internal links and section anchors resolve and all entries can be reached from Home. Keep the entry and hub badges above in sync with the Markdown files under `content/data/` and `content/HUBS/`.
 

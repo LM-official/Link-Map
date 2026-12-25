@@ -19,7 +19,7 @@ Integrate the links provided below or in my accompanying message into the existi
 ## Verify the update
 
 - Check that all supplied resources are included or that any existing duplicates are accounted for.
-- Build Quartz using the repository's existing build command. Verify that internal links and section anchors resolve and all entries are reachable from Home.
+- Build Quartz by running `npm run quartz -- build` inside `quartzV4/`. Quartz reads the root-level `content/` folder and writes the site to `quartzV4/public/`. Verify that internal links and section anchors resolve and all entries are reachable from Home.
 - Briefly report which entries were created or updated, where the resources were placed, their main connections, and any verification limitations.
 
 Leave the changes in the working tree for review. Commit or publish only when explicitly requested.
