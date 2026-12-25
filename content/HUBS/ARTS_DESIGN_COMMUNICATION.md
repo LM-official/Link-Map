@@ -25,6 +25,7 @@ How images, objects, performances, and language communicate. Explore creative te
 - [[stopMotion|Stop motion]] — Animate physical objects frame by frame.
 - [[cgi|CGI]] — Build computer-generated images for film.
 - [[motionCapture|Motion capture]] — Record movement to animate digital characters.
+- [[cinematicRealism|Why movies don't feel real anymore]] — How capture, production, and streaming choices affect the visual realism of films.
 - [[subtitles|Why we need subtitles]] — Why audiences increasingly rely on subtitles.
 - [[clipArchive|Clip archive]] — Find clips from film, television, and online media.
 

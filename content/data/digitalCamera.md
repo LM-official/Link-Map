@@ -10,3 +10,4 @@ How a sensor turns light into a digital image
 ## Connections
 - [[wetCollodion|Wet collodion photography]] — A contrasting photographic process that records an image chemically
 - [[imgHistory|History of image formats]] — Image formats concern how the resulting digital pictures are stored
+- [[cinematicRealism|Why movies don't feel real anymore]] — Examine how the digital capture process and later production choices influence the appearance of films

@@ -17,6 +17,7 @@ Programming, software systems, security, and machine intelligence. Start with a 
 - [[javaDoc|Java official documentation]] — Java API documentation and class hierarchy.
 - [[sortingAlgorithms|Sorting algorithms]] — Compare classic sorting methods.
 - [[gameOptimization|Video game optimization]] — Explore optimization in game development.
+- [[cuda|CUDA and NVIDIA's GPU ecosystem]] — How GPU parallel computing and its software ecosystem shape NVIDIA's competitive advantage.
 - [[bitwise|Why use bitwise operations]] — Understand operations that work directly on bits.
 - [[multilanguageProject|Multilanguage project]] — Combine several programming languages in one project.
 - [[polyglot|Polyglot]] — Explore files that are valid in more than one language.
@@ -50,7 +51,7 @@ Programming, software systems, security, and machine intelligence. Start with a 
 
 - [[neuralNetwork|Neural network]] — A visual introduction to neural networks.
 - [[appleAiStrategy|Apple and the AI race]] — A video essay on Apple's position in AI.
-- [[machineVsUs|Why no machine can truly replicate us]] — Questions about machines and human cognition.
+- [[machineVsUs|Why no machine can truly replicate us]] — Questions about computation, AI prediction, and human understanding.
 - [[pleo|Pleo]] — A robot dinosaur as a robotics example.
 
 ## Learning resources
