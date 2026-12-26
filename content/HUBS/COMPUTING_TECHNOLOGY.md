@@ -50,6 +50,7 @@ Programming, software systems, security, and machine intelligence. Start with a 
 ## AI & robotics
 
 - [[neuralNetwork|Neural network]] — A visual introduction to neural networks.
+- [[aiProcessors|How AI processors work]] — From logic gates and binary multipliers to tensor cores for matrix computation.
 - [[appleAiStrategy|Apple and the AI race]] — A video essay on Apple's position in AI.
 - [[machineVsUs|Why no machine can truly replicate us]] — Questions about computation, AI prediction, and human understanding.
 - [[pleo|Pleo]] — A robot dinosaur as a robotics example.
